@@ -1,0 +1,4 @@
+variant,rows,runs,access_path,median_execution_ms
+original_month_string,1000000,3,parallel_sequential_scan,63.052
+date_range_only,1000000,3,parallel_sequential_scan,58.698
+date_range_with_index,1000000,3,index_only_scan,0.206
